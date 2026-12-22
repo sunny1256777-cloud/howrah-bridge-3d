@@ -1,0 +1,4 @@
+verify/
+.vercel/
+.DS_Store
+*.log
